@@ -1,5 +1,5 @@
 Welcome to the Enventory wiki!
-change style look java
+change style look java<br>
 try {<br>
    UIManager.setLookAndFeel("com.sun.java.swing.plaf.windows.WindowsLookAndFeel");<br>
 } catch (ClassNotFoundException ex) {<br>
