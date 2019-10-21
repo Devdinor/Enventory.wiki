@@ -1,4 +1,4 @@
-Welcome to the Enventory wiki!
+Welcome to the Enventory wiki!<br><br>
 change style look java<br>
 try {<br>
    UIManager.setLookAndFeel("com.sun.java.swing.plaf.windows.WindowsLookAndFeel");<br>
